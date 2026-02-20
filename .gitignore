@@ -1,0 +1,41 @@
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media
+auth-system/backend/.env
+auth-system/backend/venv/
+auth-system/backend/migrate_error.txt
+auth-system/backend/migrate_result.txt
+auth-system/backend/migrate_result2.txt
+auth-system/backend/migrate_clean.txt
+auth-system/backend/api_test_result.txt
+auth-system/backend/debug_result.txt
+auth-system/backend/debug2.txt
+auth-system/backend/test_api.py
+auth-system/backend/debug_api.py
+auth-system/backend/check_users.py
+auth-system/backend/check_db.py
+auth-system/backend/fix_migrations.py
+auth-system/backend/reset_db.py
+
+# React / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+auth-system/frontend/.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
